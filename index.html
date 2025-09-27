@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>my social media accounts</title>
+  <!-- font awesome for icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <style>
+    html {
+      font-size: 22px;
+    }
+
+    body {
+      margin: 0;
+      height: 100vh;
+      background-color: #eee276;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-family: sans-serif;
+    }
+
+    .container {
+      display: flex;
+      gap: 20px;
+    }
+
+    .icon {
+      position: relative;
+      padding: 15px;
+      background-color: #ffffff;
+      box-shadow: 0 0 5px rgba(0, 0, 0, 0.1),
+                  0 5px 15px rgba(0, 0, 0, 0.2),
+                  0 0 25px rgba(0, 0, 0, 0.05);
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      overflow: hidden;
+      transition: all 0.5s ease;
+      cursor: pointer;
+      text-decoration: none;
+    }
+
+    .icon i {
+      font-size: 24px;
+      color: #000000;
+      transition: all 0.5s ease;
+    }
+
+    .label {
+      margin-left: 10px;
+      color: #ffffff;
+      opacity: 0;
+      font-weight: 700;
+      transform: translateX(-20px);
+      transition: all 0.5s ease;
+    }
+
+    .icon:hover i {
+      color: #ffffff;
+    }
+
+    .icon:hover .label {
+      opacity: 1;
+      transform: translateX(0);
+    }
+
+    .facebook:hover {
+      background-color: #1877f2;
+      box-shadow: 0 0 15px #1877f2, 0 0 30px #1877f2;
+    }
+
+    .instagram:hover {
+      background-color: #e4405f;
+      box-shadow: 0 0 15px #e4405f, 0 0 30px #e4405f;
+    }
+
+    .snapchat:hover {
+      background-color: #ffe100;
+      box-shadow: 0 0 15px #ffd83d, 0 0 30px #ffe100;
+    }
+
+    .tiktok:hover {
+      background-color: #010101;
+      box-shadow: 0 0 15px #ff0050, 0 0 30px #00f2ea;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <a href="https://www.facebook.com/khaleedbns" target="_blank" class="icon facebook">
+      <i class="fab fa-facebook-f"></i>
+      <span class="label">Facebook</span>
+    </a>
+    <a href="https://www.instagram.com/khaa._leeed/" target="_blank" class="icon instagram">
+      <i class="fab fa-instagram"></i>
+      <span class="label">Instagram</span>
+    </a>
+    <a href="
+https://www.snapchat.com/add/khalee_eddd?share_id=jbiD6rAZH2s&locale=en-GB" target="_blank" class="icon snapchat">
+      <i class="fab fa-snapchat"></i>
+      <span class="label">Snapchat</span>
+    </a>
+    <a href="https://www.tiktok.com/@_.khaale._.eeed._?lang=fr" target="_blank" class="icon tiktok">
+      <i class="fab fa-tiktok"></i>
+      <span class="label">TikTok</span>
+    </a>
+  </div>
+</body>
+</html>
